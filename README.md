@@ -1,16 +1,16 @@
-# GeoSpatial-Analytics-Dashboard (Clientseitiges Web-GIS)
+# GeoSpatial-Analytics-Dashboard (Clientseitige Georisiko-Analyse NRW)
 
-Ein serverloses, clientseitiges Web-GIS-Dashboard für **räumliche Echtzeitanalysen und statistische Visualisierungen** direkt im Browser — entwickelt mit **Leaflet.js**, **Turf.js**, **Chart.js** und **Bootstrap 5**.
+Ein serverloses, clientseitiges Web-GIS-Dashboard für **räumliche Echtzeit-Pufferanalysen und dynamische statistische Auswertungen geologischer Gefährdungszonen in Nordrhein-Westfalen & der Niederrheinischen Bucht** — entwickelt mit **Leaflet.js**, **Turf.js**, **Chart.js** und **Bootstrap 5**.
 
 **Live-Demo:** [Anwendung über GitHub Pages öffnen](https://halilsertkaya.github.io/GeoSpatial-Analytics-Dashboard/)
 
 ---
 
 ### Kernfunktionen
-* **Clientseitige Geodatenanalyse (Turf.js):** Dynamische Pufferzonenberechnungen und räumliche Schnittmengenabfragen direkt im Browser ohne Server-Overhead.
-* **Interaktives Umkreis-Tool:** Beliebigen Punkt auf der Karte wählen und den Suchradius per Schieberegler (10 km – 200 km) anpassen, um umliegende Risikozonen in Echtzeit abzufragen.
-* **Statistische Visualisierung (Chart.js):** Dynamische Diagramme zur sofortigen Auswertung der Risikoverteilung im gewählten Untersuchungsgebiet.
-* **Zero-Backend-Architektur:** Vollständig statische HTML/JS-Struktur für maximale Performance und problemloses Hosting über GitHub Pages.
+* **Fachlicher Referenzdatensatz (NRW & Niederrheinische Bucht):** 14 ingenieurgeologische und seismotektonische Referenzstandorte (*Erdbebenzonen nach DIN EN 1998-1 / Rurrand- & Erft-Sprungsystem, Grundwasserwiederanstieg im Rheinischen Revier, Altbergbau, Hochwasser- & Hangstabilitätszonen*).
+* **Clientseitige Geodatenanalyse (Turf.js):** Dynamische Pufferzonenberechnung (`turf.buffer`), Punkt-in-Polygon-Verschneidung (`turf.booleanPointInPolygon`) und exakte geodätische Distanzberechnung (`turf.distance`) ohne Server-Overhead.
+* **Echtzeit-Diagrammsynchronisation (Chart.js):** Jede Klick- oder Schieberegler-Änderung (`10 km – 120 km`) aktualisiert sofort sowohl das Risikoverteilungs-Diagramm als auch die nach Entfernung sortierte Ergebnisliste.
+* **Zero-Backend-Architektur:** Vollständig statische HTML/JS-Struktur mit XSS-sicherer DOM-Ausgabe für sofortiges Hosting über GitHub Pages.
 
 ---
 

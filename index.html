@@ -10,6 +10,21 @@
     <style>
         body, html { height: 100%; margin: 0; padding: 0; overflow: hidden; font-family: 'Segoe UI', system-ui, sans-serif; }
         #map { width: 100%; height: calc(100vh - 56px); }
+        .planvermerk-badge {
+            position: absolute;
+            top: 68px;
+            left: 14px;
+            z-index: 999;
+            pointer-events: none;
+            background: rgba(255, 255, 255, 0.92);
+            border: 1px solid #94a3b8;
+            border-left: 4px solid #0b3c5d;
+            color: #0f172a;
+            padding: 4px 10px;
+            border-radius: 4px;
+            font-size: 0.69rem;
+            line-height: 1.28;
+        }
         .sidebar {
             position: absolute;
             top: 70px;
@@ -38,6 +53,10 @@
     </nav>
 
     <div id="map"></div>
+    <div class="planvermerk-badge">
+        <strong style="color:#0b3c5d;">PLANVERMERK · UNABHÄNGIGE PORTFOLIOSTUDIE</strong><br>
+        Keine amtliche Gefahrenauskunft · Kein Gutachten
+    </div>
 
     <div class="sidebar p-3">
         <h6 class="fw-bold text-dark mb-3">
